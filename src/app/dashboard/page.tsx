@@ -54,12 +54,12 @@ export default function DashboardPage() {
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
           <Card>
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-              <CardTitle className="text-sm font-medium">Sybil Alerts Today</CardTitle>
+              <CardTitle className="text-sm font-medium">Sybil Alerts... </CardTitle>
               <ShieldAlert className="h-4 w-4 text-muted-foreground" />
             </CardHeader>
             <CardContent>
               <div className="text-2xl font-bold">{metrics.sybilAlerts}</div>
-              <p className="text-xs text-muted-foreground">+2 since last hour</p>
+              {/* <p className="text-xs text-muted-foreground">+2 since last hour</p> */}
             </CardContent>
           </Card>
           <Card>
@@ -78,7 +78,7 @@ export default function DashboardPage() {
               <ShieldCheck className="h-4 w-4 text-muted-foreground" />
             </CardHeader>
             <CardContent>
-              <div className="text-2xl font-bold">{metrics.sensorFlags}</div>
+              {/* <div className="text-2xl font-bold">{metrics.sensorFlags}</div> */}
               <p className="text-xs text-muted-foreground">Releasing soon...</p>
             </CardContent>
           </Card>
@@ -94,7 +94,7 @@ export default function DashboardPage() {
 
         {/* Live Map and Alerts */}
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
-            <Card className="lg:col-span-2">
+            {/* <Card className="lg:col-span-2">
               <CardHeader>
                 <CardTitle className="text-xl font-semibold">Live GPS Route Map</CardTitle>
               </CardHeader>
@@ -103,7 +103,7 @@ export default function DashboardPage() {
                     <LiveMap />
                  </div>
               </CardContent>
-            </Card>
+            </Card> */}
             {/* <Card> */}
               {/* <CardHeader>
                 <CardTitle className="text-xl font-semibold">Live Alerts</CardTitle>
